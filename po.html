@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio | Aya Razine</title>
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+:root{
+    --blue1:#0F2A44;
+    --blue2:#1F4AA8;
+    --blue3:#4A90E2;
+    --light:#f5f9ff;
+    --white:#ffffff;
+    --text:#1f2937;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:var(--light);
+    color:var(--text);
+}
+
+/* HEADER */
+.header{
+    background:linear-gradient(120deg,var(--blue1),var(--blue2),var(--blue3));
+    color:white;
+    padding:70px 20px;
+    text-align:center;
+}
+
+.header h1{
+    font-size:48px;
+    font-weight:700;
+}
+
+.header h2{
+    font-size:20px;
+    font-weight:300;
+    margin:15px 0 25px;
+}
+
+.header .contact{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+    font-size:15px;
+}
+
+/* CONTAINER */
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:50px 20px;
+}
+
+/* SECTIONS */
+.section{
+    margin-bottom:60px;
+}
+
+.section-title{
+    font-size:28px;
+    color:var(--blue2);
+    margin-bottom:30px;
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+/* CARDS */
+.card{
+    background:white;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 12px 30px rgba(0,0,0,0.07);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+/* PROFILE */
+.profile-text{
+    line-height:1.9;
+    font-size:16px;
+}
+
+/* EXPERIENCE */
+.exp-card h3{
+    color:var(--blue2);
+}
+
+.exp-card span{
+    font-size:13px;
+    color:#6b7280;
+}
+
+.exp-card ul{
+    margin-top:12px;
+    padding-left:20px;
+}
+
+/* SKILLS */
+.skills-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+}
+
+.skill-box h3{
+    color:var(--blue2);
+    margin-bottom:15px;
+}
+
+.skill-box ul{
+    list-style:none;
+}
+
+.skill-box li{
+    margin:10px 0;
+}
+
+/* BADGES */
+.badges{
+    display:flex;
+    flex-wrap:wrap;
+    gap:18px;
+}
+
+
+
+.badge{
+    background:white;
+    padding:14px 26px;
+    border-radius:40px;
+    box-shadow:0 8px 18px rgba(0,0,0,0.07);
+    font-weight:500;
+}
+
+/* FOOTER */
+.footer{
+    background:linear-gradient(120deg,var(--blue1),var(--blue2));
+    color:white;
+    text-align:center;
+    padding:45px 20px;
+}
+
+</style>
+</head>
+
+<body>
+
+
+<!-- HEADER -->
+<div class="header">
+    <h1>RAZINE AYA</h1>
+    <h2>Développeuse web | Création de solutions numériques</h2>
+    <div class="contact">
+        <div><i class="fa-solid fa-envelope"></i> ayarazine60@gmail.com</div>
+        <div><i class="fa-solid fa-phone"></i> +212 699401855</div>
+        <div><i class="fa-brands fa-linkedin"></i> linkedin.com/in/razine-aya</div>
+    </div>
+</div>
+
+<div class="container">
+
+<!-- PROFILE -->
+<div class="section">
+    <div class="section-title"><i class="fa-solid fa-user"></i> Mon Profil</div>
+    <div class="card profile-text">
+        Développeuse en informatique passionnée par la création de solutions numériques. Spécialisée dans le développement web et les bases de données, je maîtrise HTML, CSS, JavaScript, PHP, SQL ainsi que WordPress. Organisée, motivée et rigoureuse, je possède un excellent esprit d’équipe, une forte capacité d’apprentissage et une grande autonomie. Je suis à la recherche d’une opportunité professionnelle pour mettre en pratique mes compétences techniques, renforcer mon expérience et contribuer activement à des projets numériques innovants.
+    </div>
+</div>
+
+<!-- EXPERIENCE -->
+<div class="section">
+    <div class="section-title"><i class="fa-solid fa-briefcase"></i> Expériences Professionnelles</div>
+    <div class="grid">
+
+        <div class="card exp-card">
+            <h3>Assistante de direction – Maoriosc (Elburhan Shoes)</h3>
+            <span>Janv. 2025 – Mars 2025 | Casablanca</span>
+            <ul>
+                <li>Gestion administrative</li>
+                <li>Organisation de réunions</li>
+                <li>Communication professionnelle</li>
+                <li>Gestion de stock</li>
+                <li>Utilisation des outils bureautiques</li>
+            </ul>
+        </div>
+
+        <div class="card exp-card">
+            <h3>Contrôleuse des achats – Etoile d’Or</h3>
+            <span>Déc. 2023 – Nov. 2024 | Casablanca</span>
+            <ul>
+                <li>Suivi des opérations d’achat</li>
+                <li>Analyse des données</li>
+                <li>Optimisation des coûts</li>
+                <li>Gestion budgétaire</li>
+                <li>Traitement des dossiers</li>
+            </ul>
+        </div>
+
+        <div class="card exp-card">
+            <h3>Stage d’observation – Digitronics</h3>
+            <span>Fév. 2022</span>
+            <ul>
+                <li>Découverte environnement professionnel</li>
+                <li>Observation projets web</li>
+                <li>Utilisation éditeurs de code</li>
+                <li>Bases de données</li>
+                <li>Plateformes de gestion de versions</li>
+                <li>Travail collaboratif</li>
+            </ul>
+        </div>
+
+    </div>
+</div>
+
+<!-- FORMATION -->
+<div class="section">
+    <div class="section-title"><i class="fa-solid fa-graduation-cap"></i> Formation</div>
+    <div class="grid">
+        <div class="card">2021 : Baccalauréat en Sciences Physiques – Lycée Ibn Rochd</div>
+        <div class="card">2021–2023 : Technicienne spécialisée en Développement Informatique – Omnia School of Business and Technology</div>
+        <div class="card">2024 : Auto-formation en Informatique – Cours de soutien</div>
+        <div class="card">2026 : Licence en Développement Informatique (en cours)</div>
+    </div>
+</div>
+
+<!-- SKILLS -->
+<div class="section">
+    <div class="section-title"><i class="fa-solid fa-code"></i> Compétences</div>
+    <div class="skills-grid">
+
+        <div class="card skill-box">
+            <h3>Hard Skills</h3>
+            <ul>
+                <li>HTML, CSS, JavaScript, PHP</li>
+                <li>Bootstrap (responsive design)</li>
+                <li>SQL, phpMyAdmin</li>
+                <li>WordPress (maintenance, mise à jour, correction d’erreurs)</li>
+                <li>Laragon</li>
+                <li>Visual Studio Code</li>
+                <li>Interfaces web dynamiques</li>
+                <li>Débogage et tests</li>
+                <li>Notions en langage C</li>
+            </ul>
+        </div>
+
+        <div class="card skill-box">
+            <h3>Soft Skills</h3>
+            <ul>
+                <li>Apprentissage autonome</li>
+                <li>Veille technologique</li>
+                <li>Rigueur et bonnes pratiques</li>
+                <li>Organisation en mode projet</li>
+                <li>Résolution de problèmes</li>
+                <li>Autonomie et initiative</li>
+                <li>Travail en équipe</li>
+                <li>Communication technique claire</li>
+            </ul>
+        </div>
+
+    </div>
+</div>
+
+<!-- LANGUAGES -->
+<div class="section">
+    <div class="section-title"><i class="fa-solid fa-language"></i> Langues</div>
+    <div class="badges">
+        <div class="badge">🇫🇷 Français – Professionnel</div>
+        <div class="badge">🇬🇧 Anglais – Notions de base</div>
+        <div class="badge">🇲🇦 Arabe – Langue maternelle</div>
+    </div>
+</div>
+
+<!-- INTERESTS -->
+<div class="section">
+    <div class="section-title"><i class="fa-solid fa-heart"></i> Centres d’intérêt</div>
+    <div class="badges">
+        <div class="badge">🍳 Cuisine</div>
+        <div class="badge">🧘 Yoga</div>
+        <div class="badge">📚 Lecture</div>
+    </div>
+</div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    <p>Je suis prête à intégrer une équipe dynamique et à contribuer activement à des projets numériques.</p>
+    <p>Contact : ayarazine60@gmail.com | +212 699401855</p>
+</div>
+
+</body>
+</html>
